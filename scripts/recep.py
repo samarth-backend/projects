@@ -2,8 +2,10 @@ import time
 hour = time.localtime().tm_hour
 if hour < 12:
     greeting = "Good morning"
-elif hour <  17:
+elif hour < 17:
+    greeting = "Good afternoon"
+elif hour < 19:
     greeting = "Good evening"
 else:
     greeting = "Good night"
-print(f"{greeting}. How may i help you")         
+print(f"{greeting}")                
