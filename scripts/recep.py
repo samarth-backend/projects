@@ -1,5 +1,5 @@
 import time
-hour = time.localtime().tm_hour
+hour = time.localtime().tm_hour #remember this for time
 if hour < 12:
     greeting = "Good morning"
 elif hour < 17:
